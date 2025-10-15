@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaiden Cool Tee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">Zaiden Cool Tee</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>BOLD. CLEAN. ICONIC.</h1>
+            <p>Streetwear-inspired celebrity tees for men.</p>
+            <a href="#shop" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="shop">
+        <h2>Our Tees</h2>
+        <div class="products">
+            <div class="product-card">
+                <img src="images/celebrity1.jpg" alt="Celebrity Tee 1">
+                <h3>Kanye West Tee</h3>
+                <p>$35</p>
+            </div>
+            <div class="product-card">
+                <img src="images/celebrity2.jpg" alt="Celebrity Tee 2">
+                <h3>LeBron James Tee</h3>
+                <p>$35</p>
+            </div>
+            <div class="product-card">
+                <img src="images/celebrity3.jpg" alt="Celebrity Tee 3">
+                <h3>Travis Scott Tee</h3>
+                <p>$35</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-container">
+            <h2>About Zaiden Cool Tee</h2>
+            <p>Inspired by iconic streetwear, our tees combine comfort, quality, and bold design. Perfect for standing out while staying sleek.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <h2>Contact Us</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Zaiden Cool Tee. All rights reserved.</p>
+    </footer>
+</body>
+</html>
